@@ -17,5 +17,5 @@
   "main_script": "compare_models/main.py",
   "port": 8000,
   "docker_image": "supervisely/model-benchmark:6.74.73",
-  "instance_version": "6.15.40"
+  "instance_version": "6.18.3"
 }
